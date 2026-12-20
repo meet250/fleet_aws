@@ -1,0 +1,25 @@
+{
+  "name": "fleet-api",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node src/local.js",
+    "test": "node --test test/api.test.js",
+    "sim": "node scripts/simulator.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-cognito-identity-provider": "^3.600.0",
+    "@aws-sdk/client-dynamodb": "^3.600.0",
+    "@aws-sdk/client-secrets-manager": "^3.600.0",
+    "@aws-sdk/lib-dynamodb": "^3.600.0",
+    "aws-jwt-verify": "^4.0.1",
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "serverless-http": "^3.2.0"
+  },
+  "devDependencies": {
+    "dynalite": "^3.2.2",
+    "esbuild": "^0.24.2"
+  }
+}

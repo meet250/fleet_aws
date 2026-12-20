@@ -1,0 +1,6 @@
+{
+  "name": "fleet-web", "version": "1.0.0", "type": "module",
+  "scripts": { "dev": "vite", "build": "vite build" },
+  "dependencies": { "amazon-cognito-identity-js": "^6.3.12", "leaflet": "^1.9.4", "react": "^18.3.1", "react-dom": "^18.3.1" },
+  "devDependencies": { "@vitejs/plugin-react": "^4.3.1", "vite": "^5.4.0" }
+}
